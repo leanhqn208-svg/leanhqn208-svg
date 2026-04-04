@@ -7,7 +7,6 @@ I focus on transforming complex business questions into actionable insights, wit
 * **Marketing Analytics:** Measuring campaign effectiveness and ROI.
 * **E-commerce Performance:** Analyzing customer behavior to drive sales growth.
 * **Revenue & Funnel Optimization:** Identifying friction points to maximize conversion rates.
-**leanhqn208-svg/leanhqn208-svg** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 ---
 
