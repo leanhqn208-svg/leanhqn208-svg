@@ -10,5 +10,5 @@ I focus on transforming complex business questions into actionable insights, wit
 
 ---
 
-- 📫 How to reach me: ...
+## 📫 How to reach me: 
 * 📧 Email: leanhqn208@gmail.com
