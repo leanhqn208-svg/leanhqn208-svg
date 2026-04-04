@@ -1,6 +1,6 @@
 ## Hi there 👋 I'm Anh Quân 
 
-🎯 Data Analyst | Power BI | SQL | 
+🎯 Data Analyst | Power BI | SQL | Excel
 
 I focus on transforming complex business questions into actionable insights, with a core expertise in:
 
